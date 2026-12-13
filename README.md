@@ -2,6 +2,7 @@
 
 Et lite nettsted der elever og ansatte ser fire forslag til forside i Akademiets egen læringsplattform og gir en vurdering. Forslagene er skisser. Navn og innhold er oppdiktet.
 
+- Dette settet («vgs-1») er laget for elever på videregående, 16–19 år.
 - Forsidene vises i tilfeldig rekkefølge for hver person.
 - Per forside: to vurderinger fra 1 til 5 og en valgfri kommentar.
 - Til slutt: favoritt, den man helst ikke vil ha, hva som er viktigst, og hva som mangler.

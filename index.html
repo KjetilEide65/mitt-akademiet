@@ -65,6 +65,11 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 .nav{margin:auto -16px 0;background:#fff;border-top:1px solid #DCE2EA;display:flex;justify-content:space-around;padding:6px 4px}
 .nav a{min-width:60px;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#55607A;text-decoration:none}
 .nav a.on{color:#1E6B66;box-shadow:inset 0 3px 0 #1E6B66}
+.wk{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.wk div{background:#fff;border:1px solid #DCE2EA;border-radius:12px;padding:8px 2px;text-align:center;font-size:12px;color:#55607A;min-height:58px;box-sizing:border-box}
+.wk b{display:block;font-size:14px;color:#16233A}.wk .on{background:#16233A;border-color:#16233A;color:#C9D3E3}.wk .on b{color:#fff}
+.wk i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#F4B63F;margin:5px 1px 0}
+.gr{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px}
 </style>
 </head>
 <body>
@@ -112,117 +117,114 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 
 <template id="tpl-A"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
-<div><h1>God morgen, Nora</h1><p class="mut">Tirsdag. Tre timer i dag, første frist på torsdag.</p></div>
+<div><h1>Hei, Nora</h1><p class="mut">Tirsdag. Neste time starter om 20 minutter.</p></div>
 <section class="card dark">
-<div class="lab">Nå · 10.00–11.30</div>
+<div class="lab">Neste · 10.00–11.30</div>
 <h2 style="font-size: 21px">Fysikk 1 i lab 2</h2>
-<p class="mut">Ta med heftet til kapittel 5.</p>
-<button class="btn amb" style="align-self: flex-start">Åpne timen</button>
+<p class="mut">Deretter veiledningstid 12.15 og Matematikk R1 14.00.</p>
 </section>
 <section class="card">
-<div class="lab">Resten av dagen</div>
-<div>
-<div class="ln" style="border-top: 0"><div><strong>12.15 Veiledningstid</strong><div class="mut">Du har ikke valgt hva du vil jobbe med</div></div><button class="gh">Velg</button></div>
-<div class="ln"><div><strong>14.00 Matematikk R1</strong><div class="mut">Rom 204</div></div></div>
-</div>
-</section>
-<section class="card">
-<div class="lab">Frister denne uka</div>
+<div class="lab">Frister og prøver</div>
 <div>
 <div class="ln" style="border-top: 0"><span>Fagartikkel, første utkast</span><span class="mut">torsdag</span></div>
 <div class="ln"><span>Oppgavesett 3.2 i R1</span><span class="mut">fredag</span></div>
 <div class="ln"><span>Prøve i R1</span><span class="mut">fredag</span></div>
 </div>
 </section>
-<section class="card tint">
-<div class="lab">Fra mentor Henrik</div>
-<p>«Skal vi se på norskartikkelen sammen på torsdag?»</p>
+<section class="card">
+<div class="lab">Nye vurderinger</div>
+<div>
+<div class="ln" style="border-top: 0"><div><strong>Engelsk: muntlig presentasjon</strong><div class="mut">«God flyt. Varier ordforrådet mer.»</div></div><span class="gr">5</span></div>
+<div class="ln"><div><strong>Norsk: kortsvar</strong><div class="mut">«Tydelig struktur. Jobb med kildebruk.»</div></div><span class="gr">4</span></div>
+</div>
 </section>
+<div class="row"><button class="gh" type="button" style="flex: 1">Meldinger (2)</button><button class="gh" type="button" style="flex: 1">Tren med KI</button></div>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
 <template id="tpl-B"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
-<div><h1>Hei, Nora</h1><p class="mut">Du er godt i gang med uka.</p></div>
-<section class="card">
-<div class="lab">Ukas mål, satt av deg</div>
-<div>
-<div class="ln" style="border-top: 0"><span>Bli trygg på produktregelen</span><span class="pill amb">Nådd</span></div>
-<div class="ln"><span>Levere første utkast i norsk</span><span class="pill">I gang</span></div>
-<div class="ln"><span>Øve muntlig engelsk to ganger</span><span class="pill">Ikke startet</span></div>
+<div><h1>Uka di</h1><p class="mut">To frister og én prøve. Fredag er travlest.</p></div>
+<div class="wk" role="group" aria-label="Uka, gule prikker viser frister og prøver">
+<div><b>Man</b></div>
+<div class="on"><b>Tir</b>i dag</div>
+<div><b>Ons</b></div>
+<div><b>Tor</b><i></i></div>
+<div><b>Fre</b><i></i><i></i></div>
 </div>
-<p class="mut">1 av 3 mål nådd. Ta dem med til mentorsamtalen på torsdag.</p>
+<section class="card">
+<div class="lab">I dag</div>
+<div>
+<div class="ln" style="border-top: 0"><span>10.00 Fysikk 1</span><span class="mut">lab 2</span></div>
+<div class="ln"><div><strong>12.15 Veiledningstid</strong><div class="mut">Ikke planlagt</div></div><button class="gh" type="button">Planlegg</button></div>
+<div class="ln"><span>14.00 Matematikk R1</span><span class="mut">rom 204</span></div>
+</div>
 </section>
 <section class="card">
-<div class="lab">Fagene dine</div>
-<div><div class="row sp"><span>Matematikk R1</span><span class="mut">55 %</span></div><div class="bar" aria-hidden="true"><i style="width: 55%"></i></div></div>
-<div><div class="row sp"><span>Norsk</span><span class="mut">35 %</span></div><div class="bar" aria-hidden="true"><i style="width: 35%"></i></div></div>
-<div><div class="row sp"><span>Engelsk</span><span class="mut">80 %</span></div><div class="bar" aria-hidden="true"><i style="width: 80%"></i></div></div>
-<div><div class="row sp"><span>Fysikk 1</span><span class="mut">30 %</span></div><div class="bar" aria-hidden="true"><i style="width: 30%"></i></div></div>
+<div class="lab">Dette må gjøres</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Fagartikkel, første utkast</span><span class="pill">tor</span></div>
+<div class="ln"><span>Oppgavesett 3.2 i R1</span><span class="pill">fre</span></div>
+<div class="ln"><span>Prøve i R1</span><span class="pill amb">fre</span></div>
+</div>
 </section>
 <section class="card warm">
-<div class="lab">Neste steg</div>
-<p>Femten minutter til, så sitter produktregelen.</p>
-<button class="btn" style="align-self: flex-start">Fortsett i R1</button>
-</section>
-<section class="card tint">
-<div class="lab">Sist fra læreren</div>
-<p>«Du mestrer derivasjonsreglene. Neste steg er å forklare framgangsmåten din.»</p>
-<p class="mut">Ingrid, matematikk</p>
+<div class="lab">Veiledningstid denne uka</div>
+<p>Du har fire økter. To er planlagt, og torsdag er satt av til mentorsamtale med Henrik.</p>
+<button class="btn" type="button" style="align-self: flex-start">Planlegg resten</button>
 </section>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
 <template id="tpl-C"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
-<section class="card dark" style="gap: 12px; padding: 20px 16px">
-<div class="lab">Treneren din</div>
-<h1 style="font-size: 24px">Hei, Nora. Hva vil du få gjort nå?</h1>
-<button class="gh">Øve til R1-prøven på fredag</button>
-<button class="gh">Komme videre med fagartikkelen</button>
-<button class="gh">Planlegge veiledningstiden i dag</button>
-<div class="row" style="align-items: flex-end">
-<label style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; color: #C9D3E3">Eller skriv selv<input type="text" placeholder="Jeg lurer på …" style="min-height: 44px; border: 0; border-radius: 12px; padding: 0 12px; font: inherit; box-sizing: border-box; width: 100%"></label>
-<button class="btn amb">Spør</button>
-</div>
+<div><h1>Hei, Nora</h1><p class="mut">Slik ligger du an mot målene du har satt deg.</p></div>
+<section class="card">
+<div class="lab">Fagene dine</div>
+<div><div class="row sp"><span>Matematikk R1</span><span class="mut">nå 4 · mål 5</span></div><div class="bar" aria-hidden="true"><i style="width: 70%"></i></div></div>
+<div><div class="row sp"><span>Norsk</span><span class="mut">nå 5 · mål 5</span></div><div class="bar" aria-hidden="true"><i style="width: 100%"></i></div></div>
+<div><div class="row sp"><span>Engelsk</span><span class="mut">nå 4 · mål 5</span></div><div class="bar" aria-hidden="true"><i style="width: 75%"></i></div></div>
+<div><div class="row sp"><span>Fysikk 1</span><span class="mut">nå 3 · mål 4</span></div><div class="bar" aria-hidden="true"><i style="width: 55%"></i></div></div>
+</section>
+<section class="card warm">
+<div class="lab">Nærmest et løft: Matematikk R1</div>
+<p>«Du mestrer reglene. Vis framgangsmåten din tydeligere, så er du på en femmer.»</p>
+<p class="mut">Ingrid, matematikk</p>
+<button class="btn" type="button" style="align-self: flex-start">Øv på det nå</button>
 </section>
 <section class="card">
-<div class="lab">Dagen din</div>
+<div class="lab">Kommende vurderinger</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Fagartikkel i norsk</span><span class="mut">torsdag</span></div>
+<div class="ln"><span>Prøve i R1</span><span class="mut">fredag</span></div>
+</div>
+</section>
+<section class="card tint">
+<div class="lab">I dag</div>
+<p>10.00 Fysikk 1 · 12.15 Veiledningstid · 14.00 Matematikk R1</p>
+</section>
+<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
+</div></template>
+<template id="tpl-D"><div class="scr">
+<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
+<section class="card dark" style="gap: 12px; padding: 20px 16px">
+<div class="lab">Neste for deg</div>
+<h1 style="font-size: 24px">15 minutter med produktregelen</h1>
+<p class="mut">Du har prøve i R1 på fredag, og dette er det du strever mest med.</p>
+<div class="row" style="flex-wrap: wrap"><button class="btn amb" type="button">Start nå</button><button class="gh" type="button">Velg noe annet</button></div>
+</section>
+<section class="card">
+<div class="lab">Resten av dagen</div>
 <div>
 <div class="ln" style="border-top: 0"><span>10.00 Fysikk 1</span><span class="mut">lab 2</span></div>
 <div class="ln"><span>12.15 Veiledningstid</span><span class="mut">ikke planlagt</span></div>
 <div class="ln"><span>14.00 Matematikk R1</span><span class="mut">rom 204</span></div>
 </div>
 </section>
-<div class="row"><button class="gh" style="flex: 1">Meldinger (2)</button><button class="gh" style="flex: 1">Frister (3)</button></div>
+<div class="row" style="align-items: flex-end">
+<label style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; font-weight: 600">Spør treneren<input type="text" placeholder="Jeg lurer på …" style="min-height: 44px; border: 1px solid #B8C2D0; border-radius: 12px; padding: 0 12px; font: inherit; box-sizing: border-box; width: 100%"></label>
+<button class="btn" type="button">Spør</button>
+</div>
+<div class="row"><button class="gh" type="button" style="flex: 1">Frister (3)</button><button class="gh" type="button" style="flex: 1">Meldinger (2)</button></div>
 <p class="mut">Treneren bygger på Akademiets læreverk. Den gir deg ikke fasiten, men hjelper deg dit.</p>
-<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
-</div></template>
-<template id="tpl-D"><div class="scr">
-<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
-<div><h1>Hei, Nora</h1><div class="row" style="margin-top: 8px; flex-wrap: wrap"><span class="pill amb">5 dager på rad</span><span class="pill">2 nye merker</span></div></div>
-<section class="card">
-<div class="lab">Fra folkene dine</div>
-<div>
-<div class="ln" style="border-top: 0; justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">H</span><div><strong>Henrik, mentor</strong><div>Skal vi se på norskartikkelen sammen på torsdag?</div></div></div>
-<div class="ln" style="justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">A</span><div><strong>Klassen din, 2STB</strong><div>Amalie delte notater til fysikkprøven.</div></div></div>
-<div class="ln" style="justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">I</span><div><strong>Ingrid, matematikk</strong><div>Fin innsats på oppgavesett 3.1.</div></div></div>
-</div>
-</section>
-<section class="card warm">
-<div class="lab">Studiegruppa di i R1</div>
-<p>Tre av fire har gjort oppgavesett 3.2.</p>
-<button class="btn" style="align-self: flex-start">Bli med på økta i kveld kl. 19</button>
-</section>
-<section class="card tint">
-<div class="lab">Skjer på skolen</div>
-<div>
-<div class="ln" style="border-top: 0"><span>Elevrådet møtes i storefri</span><span class="mut">onsdag</span></div>
-<div class="ln"><span>Juleavslutning i kantina</span><span class="mut">fredag</span></div>
-</div>
-</section>
-<section class="card">
-<div class="lab">I dag</div>
-<p>10.00 Fysikk 1 · 12.15 Veiledningstid · 14.00 Matematikk R1</p>
-</section>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
 
@@ -238,8 +240,8 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
     for (var i = 2; i < arguments.length; i++) e.appendChild(arguments[i]);
     return e;
   }
-  var ROLES = ['Elev på ungdomsskole', 'Elev på videregående', 'Nettelev eller privatist', 'Student på høyskole eller fagskole', 'Ansatt', 'Tidligere elev'];
-  var PRI = ['Hva jeg har nå og senere i dag', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
+  var ROLES = ['Elev på Vg1', 'Elev på Vg2', 'Elev på Vg3', 'Privatist eller nettelev', 'Ansatt', 'Annet'];
+  var PRI = ['Hva jeg har nå og senere i dag', 'Plan for hele uka', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
   var KEYS = ['A', 'B', 'C', 'D'];
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   var st = { id: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(16).slice(2), rolle: '', order: shuffle(KEYS.slice()), i: 0, v: {} };
@@ -313,7 +315,7 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
     var best = val('best'), verst = val('verst');
     if (!best || !verst) { $('#e-end').hidden = false; return; }
     $('#e-end').hidden = true; $('#e-send').hidden = true;
-    var p = { id: st.id, rolle: st.rolle, rekkefolge: st.order.join(''), best: best, verst: verst.indexOf('Forside ') === 0 ? verst.slice(8) : 'Ingen',
+    var p = { id: st.id, sett: 'vgs-1', rolle: st.rolle, rekkefolge: st.order.join(''), best: best, verst: verst.indexOf('Forside ') === 0 ? verst.slice(8) : 'Ingen',
       viktigst: all('input[name="viktig"]:checked').map(function (i) { return i.value; }), mangler: $('#mangler').value.trim() };
     KEYS.forEach(function (k) { p[k + '_lyst'] = st.v[k].lyst; p[k + '_lett'] = st.v[k].lett; p[k + '_kommentar'] = st.v[k].kom; });
     if (!URLX) {

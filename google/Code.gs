@@ -3,9 +3,9 @@
 
 var ARK = 'Svar';
 var KEYS = ['A', 'B', 'C', 'D'];
-var ROLLER = ['Elev på ungdomsskole', 'Elev på videregående', 'Nettelev eller privatist', 'Student på høyskole eller fagskole', 'Ansatt', 'Tidligere elev'];
-var VIKTIG = ['Hva jeg har nå og senere i dag', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
-var KOL = ['tidspunkt', 'id', 'rolle', 'rekkefolge'];
+var ROLLER = ['Elev på Vg1', 'Elev på Vg2', 'Elev på Vg3', 'Privatist eller nettelev', 'Ansatt', 'Annet'];
+var VIKTIG = ['Hva jeg har nå og senere i dag', 'Plan for hele uka', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
+var KOL = ['tidspunkt', 'id', 'sett', 'rolle', 'rekkefolge'];
 KEYS.forEach(function (k) { KOL.push(k + '_lyst', k + '_lett', k + '_kommentar'); });
 KOL.push('best', 'verst', 'viktigst', 'mangler');
 
@@ -33,7 +33,7 @@ function doPost(e) {
     var s = SpreadsheetApp.getActive().getSheetByName(ARK);
     var finnes = s.getLastRow() > 1 && s.getRange(2, 2, s.getLastRow() - 1, 1).createTextFinder(id).matchEntireCell(true).findNext();
     if (!finnes) {
-      var rad = [new Date(), id, d.rolle, /^[ABCD]{4}$/.test(d.rekkefolge) ? d.rekkefolge : ''];
+      var rad = [new Date(), id, tekst(d.sett, 20), d.rolle, /^[ABCD]{4}$/.test(d.rekkefolge) ? d.rekkefolge : ''];
       KEYS.forEach(function (k) { rad.push(tall(d[k + '_lyst']), tall(d[k + '_lett']), tekst(d[k + '_kommentar'], 600)); });
       var viktig = (Array.isArray(d.viktigst) ? d.viktigst : []).filter(function (v) { return VIKTIG.indexOf(v) >= 0; }).slice(0, 3);
       rad.push(KEYS.indexOf(d.best) >= 0 ? d.best : '', KEYS.concat(['Ingen']).indexOf(d.verst) >= 0 ? d.verst : '', viktig.join(' | '), tekst(d.mangler, 600));
