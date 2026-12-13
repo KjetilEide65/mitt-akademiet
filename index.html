@@ -35,6 +35,13 @@ legend{font-weight:600;padding:0;margin-bottom:8px}
 textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 12px;min-height:84px;resize:vertical;width:100%;box-sizing:border-box;margin-top:8px}
 .phone{border-radius:22px;overflow:hidden;box-shadow:0 2px 12px rgba(22,35,58,.18);background:#F3F5F7}
 .phone .scr{width:100%}
+.screen{border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(22,35,58,.18);background:#F3F5F7}
+.screen .scr{transform-origin:0 0}
+body.wide main{max-width:1488px;padding:20px 24px 48px}
+body.wide main > section > *{width:100%;max-width:560px;align-self:center;box-sizing:border-box}
+body.wide main > section > #vscreen{max-width:1440px}
+body.wide main > section > #f-best{max-width:1000px}
+body.wide .th img{aspect-ratio:16/10}
 .rowb{display:flex;gap:10px;justify-content:space-between}
 .err{color:#9B1C1C;font-weight:600}
 .warn{background:#FFF6E0;border:1px solid #F0D9A0;border-radius:12px;padding:10px 12px}
@@ -70,6 +77,49 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 .wk b{display:block;font-size:14px;color:#16233A}.wk .on{background:#16233A;border-color:#16233A;color:#C9D3E3}.wk .on b{color:#fff}
 .wk i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#F4B63F;margin:5px 1px 0}
 .gr{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px}
+.mac{padding:0;flex-direction:row;gap:0;align-items:stretch}
+.mac h1{font-size:30px}
+.mac strong,.mac b{font-weight:600}
+.side{flex:none;width:216px;box-sizing:border-box;background:#fff;border-right:1px solid #DCE2EA;display:flex;flex-direction:column;gap:4px;padding:26px 14px 16px}
+.side .brand{padding:0 12px 20px;font-size:19px}
+.side nav{display:flex;flex-direction:column;gap:4px}
+.side a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:0 12px;border-radius:10px;color:#55607A;font-weight:600;font-size:14.5px;text-decoration:none}
+.side a:hover{background:#F3F5F7;color:#16233A}
+.side a.on{background:#E3F1EF;color:#134744}
+.side .n{min-width:22px;height:22px;border-radius:99px;background:#F4B63F;color:#16233A;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.side .me{margin-top:auto;display:flex;gap:10px;align-items:center;padding:14px 8px 0;border-top:1px solid #E6EAF0}
+.main{flex:1;min-width:0;box-sizing:border-box;padding:28px 36px 32px;display:flex;flex-direction:column;gap:22px}
+.mhd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.srch{width:300px;min-height:44px;box-sizing:border-box;border:1px solid #B8C2D0;border-radius:12px;padding:0 14px;font:inherit;background:#fff;color:#16233A}
+.srch::placeholder{color:#55607A}
+.g{display:grid;gap:20px;align-items:start}
+.col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.tm{flex:none;width:92px;font-variant-numeric:tabular-nums;color:#55607A;font-size:13.5px}
+.ln.l{justify-content:flex-start;gap:14px}
+.sm{font-size:13.5px}
+.hero{gap:14px;padding:32px}.mac .hero h1{font-size:36px}
+.sx{overflow-x:auto}
+.wkg{display:grid;grid-template-columns:44px repeat(5,minmax(0,1fr));gap:8px}
+.wkg .t{font-size:12.5px;color:#55607A;padding-top:9px;font-variant-numeric:tabular-nums}
+.wkg .d{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:15px;padding:9px 10px;border-radius:10px;background:#F3F5F7;display:flex;justify-content:space-between;align-items:baseline}
+.wkg .d small{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:12px;color:#55607A}
+.wkg .d.on{background:#16233A;color:#fff}.wkg .d.on small{color:#C9D3E3}
+.blk{box-sizing:border-box;min-height:74px;background:#F3F5F7;border:1px solid #DCE2EA;border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;color:#16233A;text-align:left;display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.blk b{font-size:14px;line-height:1.25}
+.blk span{color:#55607A}
+.blk.vt{background:#E3F1EF;border-color:#C9E3DF}
+.blk.op{background:#fff;border:1.5px dashed #8492A8;cursor:pointer}
+.blk.op span{color:#1E6B66;font-weight:600;text-decoration:underline}
+.blk.pr{background:#F4B63F;border-color:#F4B63F}.blk.pr span{color:#16233A}
+.blk.nx{background:#fff;border-color:#1E6B66;box-shadow:inset 0 0 0 1px #1E6B66}
+.blk.no{background:transparent;border-color:transparent;color:#55607A;justify-content:center}
+.blk.fr{min-height:0;background:#FFF6E0;border-color:#F0D9A0}
+.tbw{overflow-x:auto;margin:0 -8px}
+.tb{display:grid;grid-template-columns:minmax(0,1.25fr) 46px 46px minmax(0,1.5fr) minmax(0,1.45fr);align-items:center}
+.tb>*{padding:8px;border-top:1px solid #E6EAF0;min-height:40px;box-sizing:border-box;display:flex;align-items:center}
+.tb>.tbh{border-top:0;min-height:0;padding:0 8px 8px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#55607A}
+.tb .gr{justify-content:center}.tb .c{justify-content:center}
+.tb .bar{flex:1;margin:0}
 </style>
 </head>
 <body>
@@ -98,7 +148,7 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 
 <section data-step="end" hidden>
 <h1 class="t">Til slutt</h1>
-<fieldset><legend>Hvilken forside liker du best?</legend><div class="th" id="best"></div></fieldset>
+<fieldset id="f-best"><legend>Hvilken forside liker du best?</legend><div class="th" id="best"></div></fieldset>
 <fieldset id="verst"><legend>Hvilken forside ville du helst ikke hatt?</legend></fieldset>
 <fieldset id="viktig"><legend>Hva er viktigst for deg på forsiden? Velg inntil tre.</legend></fieldset>
 <p class="err" id="e-viktig" hidden>Du kan velge inntil tre.</p>
@@ -141,6 +191,70 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 <div class="row"><button class="gh" type="button" style="flex: 1">Meldinger (2)</button><button class="gh" type="button" style="flex: 1">Tren med KI</button></div>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
+<template id="tpl-mac-A"><div class="scr mac" style="width: 1440px; min-height: 900px">
+<aside class="side"><span class="brand">Mitt Akademiet</span><nav aria-label="Meny"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger <span class="n">2</span></a></nav><div class="me"><span class="ini">N</span><div><strong>Nora</strong><div class="mut">Vg2 · profilen din</div></div></div></aside>
+<div class="main">
+<div class="mhd"><div><h1>Hei, Nora</h1><p class="mut">Tirsdag. Neste time starter om 20 minutter.</p></div><input class="srch" type="search" aria-label="Søk" placeholder="Søk i fag, oppgaver og meldinger"></div>
+<div class="g" style="grid-template-columns: 1.1fr 1fr .95fr">
+<div class="col">
+<section class="card dark" style="padding: 22px; gap: 12px">
+<div class="lab">Neste · 10.00–11.30</div>
+<h2 style="font-size: 26px">Fysikk 1 i lab 2</h2>
+<p class="mut">Tema: Newtons lover. Ta med forarbeidet til labben.</p>
+<div class="row" style="flex-wrap: wrap"><button class="btn amb" type="button">Åpne faget</button><button class="gh" type="button">Se forarbeidet</button></div>
+</section>
+<section class="card">
+<div class="lab">Resten av dagen</div>
+<div>
+<div class="ln l" style="border-top: 0"><span class="tm">12.15–13.45</span><div style="flex: 1"><strong>Veiledningstid</strong><div class="mut">Ikke planlagt</div></div><button class="gh" type="button">Planlegg</button></div>
+<div class="ln l"><span class="tm">14.00–15.30</span><div style="flex: 1"><strong>Matematikk R1</strong><div class="mut">Rom 204 · derivasjon: produktregelen</div></div></div>
+<div class="ln l"><span class="tm">I morgen</span><div style="flex: 1" class="mut">Du starter 08.15 med Engelsk i rom 108.</div></div>
+</div>
+</section>
+<section class="card tint">
+<div class="lab">Tren med KI</div>
+<p>Øv 15 minutter på produktregelen før prøven på fredag.</p>
+<button class="btn" type="button" style="align-self: flex-start">Start en økt</button>
+</section>
+</div>
+<div class="col">
+<section class="card">
+<div class="lab">Frister og prøver</div>
+<div>
+<div class="mut" style="font-weight: 600; padding-bottom: 4px">Denne uka</div>
+<div class="ln"><div><strong>Fagartikkel, første utkast</strong><div class="mut">Norsk</div></div><span class="mut">torsdag</span></div>
+<div class="ln"><div><strong>Oppgavesett 3.2</strong><div class="mut">Matematikk R1</div></div><span class="mut">fredag</span></div>
+<div class="ln"><div><strong>Prøve i R1</strong><div class="mut">Kapittel 3: derivasjon</div></div><span class="pill amb">fredag</span></div>
+<div class="mut" style="font-weight: 600; padding: 12px 0 4px; border-top: 1px solid #E6EAF0">Neste uke</div>
+<div class="ln"><div><strong>Labrapport</strong><div class="mut">Fysikk 1</div></div><span class="mut">tirsdag</span></div>
+<div class="ln"><div><strong>Fagsamtale</strong><div class="mut">Engelsk</div></div><span class="mut">torsdag</span></div>
+</div>
+</section>
+<section class="card">
+<div class="row sp"><div class="lab">Fravær dette halvåret</div><span class="pill">2 %</span></div>
+<p class="mut">6 timer. Ingen fag er i nærheten av grensen.</p>
+</section>
+</div>
+<div class="col">
+<section class="card">
+<div class="lab">Nye vurderinger</div>
+<div>
+<div class="ln" style="border-top: 0"><div><strong>Engelsk: muntlig presentasjon</strong><div class="mut">«God flyt. Varier ordforrådet mer.»</div></div><span class="gr">5</span></div>
+<div class="ln"><div><strong>Norsk: kortsvar</strong><div class="mut">«Tydelig struktur. Jobb med kildebruk.»</div></div><span class="gr">4</span></div>
+</div>
+</section>
+<section class="card">
+<div class="lab">Meldinger (2)</div>
+<div>
+<div class="ln l" style="border-top: 0; align-items: flex-start"><span class="ini">I</span><div><strong>Ingrid, matematikk</strong><div class="mut">Husk godkjent kalkulator til prøven på fredag.</div></div></div>
+<div class="ln l" style="align-items: flex-start"><span class="ini">H</span><div><strong>Henrik, mentor</strong><div class="mut">Passer torsdag 12.15 fortsatt for samtalen?</div></div></div>
+</div>
+<button class="gh sm" type="button" style="align-self: flex-start">Åpne meldinger</button>
+</section>
+</div>
+</div>
+</div>
+</div></template>
 <template id="tpl-B"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
 <div><h1>Uka di</h1><p class="mut">To frister og én prøve. Fredag er travlest.</p></div>
@@ -174,6 +288,80 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 </section>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
+<template id="tpl-mac-B"><div class="scr mac" style="width: 1440px; min-height: 900px">
+<aside class="side"><span class="brand">Mitt Akademiet</span><nav aria-label="Meny"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger <span class="n">2</span></a></nav><div class="me"><span class="ini">N</span><div><strong>Nora</strong><div class="mut">Vg2 · profilen din</div></div></div></aside>
+<div class="main">
+<div class="mhd"><div><h1>Uka di</h1><p class="mut">To frister og én prøve. Fredag er travlest.</p></div><input class="srch" type="search" aria-label="Søk" placeholder="Søk i fag, oppgaver og meldinger"></div>
+<div class="g" style="grid-template-columns: minmax(0, 1fr) 340px">
+<section class="card" style="gap: 14px">
+<div class="row sp"><div class="lab">Timeplan og veiledningstid</div><div class="row"><button class="gh sm" type="button">Forrige uke</button><button class="gh sm" type="button">Neste uke</button></div></div>
+<div class="sx">
+<div class="wkg" role="group" aria-label="Uka, time for time">
+<span></span>
+<div class="d">Man</div>
+<div class="d on">Tir <small>i dag</small></div>
+<div class="d">Ons</div>
+<div class="d">Tor</div>
+<div class="d">Fre</div>
+
+<span class="t">08.15</span>
+<div class="blk"><b>Norsk</b><span>Rom 112</span></div>
+<div class="blk no">Starter 10.00</div>
+<div class="blk"><b>Engelsk</b><span>Rom 108</span></div>
+<div class="blk"><b>Fysikk 1</b><span>Lab 2</span></div>
+<div class="blk pr"><b>Prøve i R1</b><span>Rom 204</span></div>
+
+<span class="t">10.00</span>
+<div class="blk"><b>Matematikk R1</b><span>Rom 204</span></div>
+<div class="blk nx"><b>Fysikk 1</b><span>Lab 2 · neste time</span></div>
+<div class="blk"><b>Spansk II</b><span>Rom 210</span></div>
+<div class="blk"><b>Historie</b><span>Rom 115</span></div>
+<div class="blk"><b>Engelsk</b><span>Rom 108</span></div>
+
+<span class="t">12.15</span>
+<div class="blk vt"><b>Veiledningstid</b><span>R1-oppgaver</span></div>
+<button class="blk op" type="button"><b>Veiledningstid</b><span>Planlegg</span></button>
+<div class="blk"><b>Kroppsøving</b><span>Hallen</span></div>
+<div class="blk vt"><b>Veiledningstid</b><span>Mentorsamtale med Henrik</span></div>
+<button class="blk op" type="button"><b>Veiledningstid</b><span>Planlegg</span></button>
+
+<span class="t">14.00</span>
+<div class="blk"><b>Historie</b><span>Rom 115</span></div>
+<div class="blk"><b>Matematikk R1</b><span>Rom 204</span></div>
+<div class="blk no">Fri</div>
+<div class="blk"><b>Norsk</b><span>Rom 112</span></div>
+<div class="blk no">Fri</div>
+
+<span class="t">Frist</span>
+<span></span>
+<span></span>
+<span></span>
+<div class="blk fr"><b>Fagartikkel</b><span>Norsk · utkast</span></div>
+<div class="blk fr"><b>Oppgavesett</b><span>3.2 i R1</span></div>
+</div>
+</div>
+<p class="mut">Grønne felt er veiledningstid du har planlagt. Stiplede felt er ikke planlagt ennå.</p>
+</section>
+<div class="col">
+<section class="card">
+<div class="lab">Dette må gjøres</div>
+<div>
+<div class="ln" style="border-top: 0"><div><strong>Fagartikkel, første utkast</strong><div class="mut">Norsk · utkastet er halvveis</div></div><span class="pill">tor</span></div>
+<div class="ln"><div><strong>Oppgavesett 3.2 i R1</strong><div class="mut">8 av 14 oppgaver er gjort</div></div><span class="pill">fre</span></div>
+<div class="ln"><div><strong>Prøve i R1</strong><div class="mut">Kapittel 3: derivasjon</div></div><span class="pill amb">fre</span></div>
+</div>
+</section>
+<section class="card warm">
+<div class="lab">Veiledningstid denne uka</div>
+<p>Du har fire økter. To er planlagt, og torsdag er satt av til mentorsamtale med Henrik.</p>
+<p class="mut">Forslag: bruk dagens økt på å øve til R1-prøven.</p>
+<button class="btn" type="button" style="align-self: flex-start">Planlegg resten</button>
+</section>
+<div class="row"><button class="gh" type="button" style="flex: 1">Meldinger (2)</button><button class="gh" type="button" style="flex: 1">Tren med KI</button></div>
+</div>
+</div>
+</div>
+</div></template>
 <template id="tpl-C"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
 <div><h1>Hei, Nora</h1><p class="mut">Slik ligger du an mot målene du har satt deg.</p></div>
@@ -203,6 +391,60 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 </section>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
+<template id="tpl-mac-C"><div class="scr mac" style="width: 1440px; min-height: 900px">
+<aside class="side"><span class="brand">Mitt Akademiet</span><nav aria-label="Meny"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger <span class="n">2</span></a></nav><div class="me"><span class="ini">N</span><div><strong>Nora</strong><div class="mut">Vg2 · profilen din</div></div></div></aside>
+<div class="main">
+<div class="mhd"><div><h1>Hei, Nora</h1><p class="mut">Slik ligger du an mot målene du har satt deg.</p></div><input class="srch" type="search" aria-label="Søk" placeholder="Søk i fag, oppgaver og meldinger"></div>
+<div class="g" style="grid-template-columns: minmax(0, 1fr) 380px">
+<div class="col">
+<section class="card" style="gap: 14px">
+<div class="row sp"><div class="lab">Fagene dine</div><button class="gh sm" type="button">Skjul karakterer</button></div>
+<div class="tbw">
+<div class="tb">
+<span class="tbh">Fag</span><span class="tbh c">Nå</span><span class="tbh c">Mål</span><span class="tbh">Mot målet</span><span class="tbh">Neste vurdering</span>
+<strong>Matematikk R1</strong><span class="gr">4</span><span class="gr">5</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 70%"></i></span></span><span class="mut">Prøve på fredag</span>
+<strong>Norsk</strong><span class="gr">5</span><span class="gr">5</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 100%"></i></span></span><span class="mut">Fagartikkel på torsdag</span>
+<strong>Engelsk</strong><span class="gr">4</span><span class="gr">5</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 75%"></i></span></span><span class="mut">Fagsamtale neste uke</span>
+<strong>Fysikk 1</strong><span class="gr">3</span><span class="gr">4</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 55%"></i></span></span><span class="mut">Labrapport neste uke</span>
+<strong>Historie</strong><span class="gr">4</span><span class="gr">4</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 100%"></i></span></span><span class="mut">Ingen planlagt</span>
+<strong>Spansk II</strong><span class="gr">4</span><span class="gr">5</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 70%"></i></span></span><span class="mut">Muntlig i januar</span>
+<strong>Kroppsøving</strong><span class="gr">5</span><span class="gr">5</span><span class="bw"><span class="bar" aria-hidden="true"><i style="width: 100%"></i></span></span><span class="mut">Ingen planlagt</span>
+</div>
+</div>
+<p class="mut">Du er på målet i tre av sju fag. Målene setter du selv, og du kan endre dem når du vil.</p>
+</section>
+<section class="card">
+<div class="lab">Siste tilbakemeldinger</div>
+<div>
+<div class="ln" style="border-top: 0"><div><strong>Engelsk: muntlig presentasjon</strong><div class="mut">«God flyt. Varier ordforrådet mer.»</div></div><span class="gr">5</span></div>
+<div class="ln"><div><strong>Norsk: kortsvar</strong><div class="mut">«Tydelig struktur. Jobb med kildebruk.»</div></div><span class="gr">4</span></div>
+</div>
+</section>
+</div>
+<div class="col">
+<section class="card warm">
+<div class="lab">Nærmest et løft: Matematikk R1</div>
+<p>«Du mestrer reglene. Vis framgangsmåten din tydeligere, så er du på en femmer.»</p>
+<p class="mut">Ingrid, matematikk</p>
+<button class="btn" type="button" style="align-self: flex-start">Øv på det nå</button>
+</section>
+<section class="card">
+<div class="lab">Kommende vurderinger</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Fagartikkel i norsk</span><span class="mut">torsdag</span></div>
+<div class="ln"><span>Prøve i R1</span><span class="mut">fredag</span></div>
+<div class="ln"><span>Labrapport i fysikk</span><span class="mut">neste uke</span></div>
+<div class="ln"><span>Fagsamtale i engelsk</span><span class="mut">neste uke</span></div>
+</div>
+</section>
+<section class="card tint">
+<div class="lab">I dag</div>
+<p>10.00 Fysikk 1 · 12.15 Veiledningstid · 14.00 Matematikk R1</p>
+</section>
+</div>
+</div>
+</div>
+</div></template>
 <template id="tpl-D"><div class="scr">
 <div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
 <section class="card dark" style="gap: 12px; padding: 20px 16px">
@@ -227,6 +469,63 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
 <p class="mut">Treneren bygger på Akademiets læreverk. Den gir deg ikke fasiten, men hjelper deg dit.</p>
 <nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
 </div></template>
+<template id="tpl-mac-D"><div class="scr mac" style="width: 1440px; min-height: 900px">
+<aside class="side"><span class="brand">Mitt Akademiet</span><nav aria-label="Meny"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger <span class="n">2</span></a></nav><div class="me"><span class="ini">N</span><div><strong>Nora</strong><div class="mut">Vg2 · profilen din</div></div></div></aside>
+<div class="main">
+<div class="mhd"><div><h1>Hei, Nora</h1><p class="mut">Tirsdag. Neste time starter om 20 minutter.</p></div><input class="srch" type="search" aria-label="Søk" placeholder="Søk i fag, oppgaver og meldinger"></div>
+<div class="g" style="grid-template-columns: 1.35fr 1fr">
+<div class="col">
+<section class="card dark hero">
+<div class="lab">Neste for deg</div>
+<h1>15 minutter med produktregelen</h1>
+<p class="mut" style="font-size: 16px">Du har prøve i R1 på fredag, og dette er det du strever mest med.</p>
+<p class="mut">Fire oppgaver med hint underveis. Du kan stoppe når du vil.</p>
+<div class="row" style="flex-wrap: wrap; margin-top: 6px"><button class="btn amb" type="button">Start nå</button><button class="gh" type="button">Velg noe annet</button></div>
+</section>
+<div class="lab">Andre forslag</div>
+<div class="g" style="grid-template-columns: 1fr 1fr; align-items: stretch">
+<section class="card">
+<h2>Skriv ferdig innledningen</h2>
+<p class="mut">Norsk · 20 minutter · frist torsdag</p>
+<button class="gh sm" type="button" style="align-self: flex-start">Åpne utkastet</button>
+</section>
+<section class="card">
+<h2>Repeter Newtons andre lov</h2>
+<p class="mut">Fysikk 1 klokka 10.00 · 10 minutter</p>
+<button class="gh sm" type="button" style="align-self: flex-start">Start</button>
+</section>
+</div>
+<p class="mut">Treneren bygger på Akademiets læreverk. Den gir deg ikke fasiten, men hjelper deg dit.</p>
+</div>
+<div class="col">
+<section class="card">
+<div class="row" style="align-items: flex-end">
+<label style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #55607A">Spør treneren<input type="text" placeholder="Jeg lurer på …" style="min-height: 44px; border: 1px solid #B8C2D0; border-radius: 12px; padding: 0 12px; font: 400 15px Inter, system-ui, sans-serif; letter-spacing: 0; text-transform: none; box-sizing: border-box; width: 100%"></label>
+<button class="btn" type="button">Spør</button>
+</div>
+<div class="row" style="flex-wrap: wrap; gap: 8px"><button class="gh sm" type="button">Forklar produktregelen</button><button class="gh sm" type="button">Lag en øveprøve i R1</button><button class="gh sm" type="button">Hjelp meg i gang med fagartikkelen</button></div>
+</section>
+<section class="card">
+<div class="lab">Resten av dagen</div>
+<div>
+<div class="ln" style="border-top: 0"><span>10.00 Fysikk 1</span><span class="mut">lab 2</span></div>
+<div class="ln"><span>12.15 Veiledningstid</span><span class="mut">ikke planlagt</span></div>
+<div class="ln"><span>14.00 Matematikk R1</span><span class="mut">rom 204</span></div>
+</div>
+</section>
+<section class="card">
+<div class="lab">Frister (3)</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Fagartikkel, første utkast</span><span class="mut">torsdag</span></div>
+<div class="ln"><span>Oppgavesett 3.2 i R1</span><span class="mut">fredag</span></div>
+<div class="ln"><span>Prøve i R1</span><span class="mut">fredag</span></div>
+</div>
+<button class="gh sm" type="button" style="align-self: flex-start">Meldinger (2)</button>
+</section>
+</div>
+</div>
+</div>
+</div></template>
 
 <script src="config.js"></script>
 <script>
@@ -243,6 +542,9 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
   var ROLES = ['Elev på Vg1', 'Elev på Vg2', 'Elev på Vg3', 'Privatist eller nettelev', 'Ansatt', 'Annet'];
   var PRI = ['Hva jeg har nå og senere i dag', 'Plan for hele uka', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
   var KEYS = ['A', 'B', 'C', 'D'];
+  // Brede skjermer får Mac-utgaven av forsidene. Valget gjøres én gang, så det ikke skifter midt i testen.
+  var MAC = !!(window.matchMedia && window.matchMedia('(min-width: 1200px)').matches);
+  if (MAC) document.body.classList.add('wide');
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   var st = { id: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(16).slice(2), rolle: '', order: shuffle(KEYS.slice()), i: 0, v: {} };
   KEYS.forEach(function (k) { st.v[k] = { lyst: '', lett: '', kom: '' }; });
@@ -258,6 +560,7 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
   function setv(name, v) { all('input[name="' + name + '"]').forEach(function (i) { i.checked = (i.value === String(v)); }); }
   function show(step) {
     all('main > section').forEach(function (s) { s.hidden = (s.getAttribute('data-step') !== step); });
+    if (step === 'v') fit();
     window.scrollTo(0, 0);
     var h = $('main > section[data-step="' + step + '"] h1');
     if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
@@ -266,7 +569,7 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
   radios($('#rolle'), 'rolle', ROLES);
   scale($('#q-lyst'), 'lyst', 'ingen lyst', 'veldig lyst');
   scale($('#q-lett'), 'lett', 'veldig vanskelig', 'veldig lett');
-  KEYS.forEach(function (k) { $('#best').appendChild(el('label', {}, el('input', { type: 'radio', name: 'best', value: k }), el('img', { src: 'img/Forside-' + k + '.png', alt: '', loading: 'lazy' }), el('span', { text: 'Forside ' + k }))); });
+  KEYS.forEach(function (k) { $('#best').appendChild(el('label', {}, el('input', { type: 'radio', name: 'best', value: k }), el('img', { src: 'img/Forside-' + (MAC ? 'Mac-' : '') + k + '.png', alt: '', loading: 'lazy' }), el('span', { text: 'Forside ' + k }))); });
   radios($('#verst'), 'verst', KEYS.map(function (k) { return 'Forside ' + k; }).concat(['Ingen av dem er dårlige']));
   PRI.forEach(function (p) { $('#viktig').appendChild(el('label', { 'class': 'opt' }, el('input', { type: 'checkbox', name: 'viktig', value: p }), el('span', { text: p }))); });
   $('#viktig').addEventListener('change', function (e) {
@@ -276,11 +579,24 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
   });
   $('#vscreen').addEventListener('click', function (e) { if (e.target.closest('a')) e.preventDefault(); });
 
+  // Mac-skissen er 1440 punkter bred og krympes så den får plass i vinduet.
+  function fit() {
+    var host = $('#vscreen'), s = host.firstElementChild;
+    if (!MAC || !s || !host.clientWidth) return;
+    var f = Math.min(1, host.clientWidth / 1440);
+    s.style.transform = 'scale(' + f + ')';
+    host.style.height = Math.round(s.offsetHeight * f) + 'px';
+  }
+  window.addEventListener('resize', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
   function renderV() {
     var k = st.order[st.i], host = $('#vscreen');
     $('#vcount').textContent = 'Forside ' + (st.i + 1) + ' av 4';
     $('#vname').textContent = 'Forside ' + k;
-    host.replaceChildren($('#tpl-' + k).content.cloneNode(true));
+    host.className = MAC ? 'screen' : 'phone';
+    host.replaceChildren($('#tpl-' + (MAC ? 'mac-' : '') + k).content.cloneNode(true));
+    fit();
     host.setAttribute('aria-label', 'Forside ' + k + ', skisse');
     setv('lyst', st.v[k].lyst); setv('lett', st.v[k].lett); $('#kom').value = st.v[k].kom;
     $('#e-v').hidden = true;
@@ -315,7 +631,7 @@ textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 1
     var best = val('best'), verst = val('verst');
     if (!best || !verst) { $('#e-end').hidden = false; return; }
     $('#e-end').hidden = true; $('#e-send').hidden = true;
-    var p = { id: st.id, sett: 'vgs-1', rolle: st.rolle, rekkefolge: st.order.join(''), best: best, verst: verst.indexOf('Forside ') === 0 ? verst.slice(8) : 'Ingen',
+    var p = { id: st.id, sett: 'vgs-1', visning: MAC ? 'mac' : 'mobil', rolle: st.rolle, rekkefolge: st.order.join(''), best: best, verst: verst.indexOf('Forside ') === 0 ? verst.slice(8) : 'Ingen',
       viktigst: all('input[name="viktig"]:checked').map(function (i) { return i.value; }), mangler: $('#mangler').value.trim() };
     KEYS.forEach(function (k) { p[k + '_lyst'] = st.v[k].lyst; p[k + '_lett'] = st.v[k].lett; p[k + '_kommentar'] = st.v[k].kom; });
     if (!URLX) {

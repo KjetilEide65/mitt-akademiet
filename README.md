@@ -3,6 +3,7 @@
 Et lite nettsted der elever og ansatte ser fire forslag til forside i Akademiets egen læringsplattform og gir en vurdering. Forslagene er skisser. Navn og innhold er oppdiktet.
 
 - Dette settet («vgs-1») er laget for elever på videregående, 16–19 år.
+- Åpnes testen i et vindu som er minst 1200 punkter bredt, vises Mac-utgaven av forsidene. Ellers vises mobilutgaven. Den som tester, ser bare én av utgavene.
 - Forsidene vises i tilfeldig rekkefølge for hver person.
 - Per forside: to vurderinger fra 1 til 5 og en valgfri kommentar.
 - Til slutt: favoritt, den man helst ikke vil ha, hva som er viktigst, og hva som mangler.
@@ -18,7 +19,9 @@ Så lenge `config.js` er tom, kjører siden i testmodus og lagrer ingenting.
 4. Velg Implementer > Ny implementering > Nettapp. Sett «Kjør som» til deg selv og «Hvem har tilgang» til «Alle».
 5. Kopier nettapp-adressen og lim den inn i `config.js`.
 
-Svarene kommer i arket «Svar». Arket «Oppsummering» oppdateres ved hvert svar og viser snitt per forside, tall per gruppe og hva testerne mener er viktigst. Grupper med færre enn fem svar vises ikke med snitt.
+Svarene kommer i arket «Svar». Kolonnen «visning» viser om testeren så mobilutgaven eller Mac-utgaven. Arket «Oppsummering» oppdateres ved hvert svar og viser snitt per forside og tall per gruppe, hver for seg for de to utgavene, og hva testerne mener er viktigst. Grupper med færre enn fem svar vises ikke med snitt.
+
+Har du limt inn en eldre utgave av skriptet i et regneark, lager du et nytt, tomt regneark og gjør trinnene over på nytt. Kolonnene er endret.
 
 ## Slik publiseres siden
 
