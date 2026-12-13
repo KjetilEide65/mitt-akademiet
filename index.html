@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hvilken forside liker du best? – Mitt Akademiet</title>
+<style>
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url('fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url('fonts/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:500;font-display:swap;src:url('fonts/space-grotesk-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:700;font-display:swap;src:url('fonts/space-grotesk-latin-700-normal.woff2') format('woff2')}
+:root{color-scheme:light}
+body{margin:0;background:#E9EDF2;color:#16233A;font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.5}
+.hd{background:#16233A;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.hd b{font-family:'Space Grotesk',Inter,sans-serif;font-size:17px}
+main{max-width:430px;margin:0 auto;padding:20px 16px 48px}
+main > section{display:flex;flex-direction:column;gap:18px}
+main > section[hidden]{display:none}
+h1.t{font-family:'Space Grotesk',Inter,sans-serif;font-size:26px;line-height:1.2;margin:0;outline:0}
+main p{margin:0}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:8px}
+.opt{display:flex;gap:10px;align-items:center;min-height:44px;padding:4px 12px;border:1px solid #B8C2D0;border-radius:12px;background:#fff}
+.opt:has(input:checked){border-color:#1E6B66;background:#E3F1EF;box-shadow:inset 0 0 0 1px #1E6B66}
+.opt input{width:20px;height:20px;accent-color:#1E6B66;flex:none}
+.sc{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.sc label,.th label{position:relative;border:1px solid #B8C2D0;background:#fff;font-weight:600}
+.sc label{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px}
+.sc input,.th input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.sc label:has(input:checked){background:#1E6B66;color:#fff;border-color:#1E6B66}
+.sc label:has(input:focus-visible),.th label:has(input:focus-visible){outline:3px solid #F4B63F;outline-offset:2px}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:#55607A}
+textarea{font:inherit;border:1px solid #B8C2D0;border-radius:12px;padding:10px 12px;min-height:84px;resize:vertical;width:100%;box-sizing:border-box;margin-top:8px}
+.phone{border-radius:22px;overflow:hidden;box-shadow:0 2px 12px rgba(22,35,58,.18);background:#F3F5F7}
+.phone .scr{width:100%}
+.rowb{display:flex;gap:10px;justify-content:space-between}
+.err{color:#9B1C1C;font-weight:600}
+.warn{background:#FFF6E0;border:1px solid #F0D9A0;border-radius:12px;padding:10px 12px}
+.th{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.th label{display:flex;flex-direction:column;gap:6px;border-width:2px;border-color:#DCE2EA;border-radius:14px;padding:8px}
+.th img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:8px;display:block}
+.th label:has(input:checked){border-color:#1E6B66;background:#E3F1EF}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.scr{box-sizing:border-box;background:#F3F5F7;color:#16233A;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.45;padding:16px 16px 0;display:flex;flex-direction:column;gap:14px}
+.scr h1,.scr h2{font-family:'Space Grotesk',Inter,sans-serif;margin:0;line-height:1.2}
+.scr h1{font-size:26px}.scr h2{font-size:17px}.scr p{margin:0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:17px}
+.av{width:44px;height:44px;border-radius:50%;border:0;background:#16233A;color:#fff;font:inherit;font-weight:600}
+.card{background:#fff;border:1px solid #DCE2EA;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.dark{background:#16233A;color:#fff;border-color:#16233A}.warm{background:#FFF6E0;border-color:#F0D9A0}.tint{background:#E3F1EF;border-color:#C9E3DF}
+.lab{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#55607A}
+.mut{color:#55607A;font-size:13.5px}.dark .lab,.dark .mut{color:#C9D3E3}
+.btn{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#1E6B66;color:#fff;font:inherit;font-weight:600}
+.btn.amb{background:#F4B63F;color:#16233A}
+.gh{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid #B8C2D0;background:#fff;color:#16233A;font:inherit;font-weight:500;text-align:left}
+.row{display:flex;gap:10px;align-items:center}.sp{justify-content:space-between}
+.ln{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #E6EAF0}
+.bar{height:8px;border-radius:99px;background:#E6EAF0;margin-top:6px}.bar i{display:block;height:8px;border-radius:99px;background:#1E6B66}
+.pill{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:99px;background:#fff;border:1px solid #DCE2EA;font-size:13px;font-weight:600}
+.pill.amb{background:#F4B63F;border-color:#F4B63F}
+.ini{flex:none;width:36px;height:36px;border-radius:50%;background:#E3F1EF;color:#134744;font-weight:600;display:flex;align-items:center;justify-content:center}
+.nav{margin:auto -16px 0;background:#fff;border-top:1px solid #DCE2EA;display:flex;justify-content:space-around;padding:6px 4px}
+.nav a{min-width:60px;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#55607A;text-decoration:none}
+.nav a.on{color:#1E6B66;box-shadow:inset 0 3px 0 #1E6B66}
+</style>
+</head>
+<body>
+<header class="hd"><b>Mitt Akademiet</b><span>Test av forsider</span></header>
+<main>
+<noscript><p class="warn">Denne siden trenger JavaScript for å virke.</p></noscript>
+
+<section data-step="intro">
+<h1 class="t">Hvilken forside liker du best?</h1>
+<p>Akademiet lager en ny læringsplattform, og vi vil høre hva du mener. Du får se fire forslag til forside. Det tar tre til fire minutter.</p>
+<p class="mut">Svarene er anonyme. Ikke skriv navn på deg selv eller andre. Er du ansatt? Svar ut fra hva du tror hjelper elevene. Navn og innhold i forslagene er oppdiktet.</p>
+<fieldset id="rolle"><legend>Hvem er du?</legend></fieldset>
+<p class="err" id="e-rolle" hidden>Velg hvem du er før du starter.</p>
+<button class="btn" id="start" type="button">Start</button>
+</section>
+
+<section data-step="v" hidden>
+<div><p class="lab" id="vcount">Forside 1 av 4</p><h1 class="t" id="vname">Forside</h1></div>
+<div class="phone" id="vscreen" role="group"></div>
+<fieldset id="q-lyst"><legend>Hvor mye lyst får du til å åpne denne forsiden?</legend></fieldset>
+<fieldset id="q-lett"><legend>Hvor lett er det å se hva du bør gjøre nå?</legend></fieldset>
+<label style="font-weight: 600">Hva er det beste og det dårligste med den? (valgfritt)<textarea id="kom" maxlength="600"></textarea></label>
+<p class="err" id="e-v" hidden>Svar på begge spørsmålene med tall før du går videre.</p>
+<div class="rowb"><button class="gh" id="back" type="button">Tilbake</button><button class="btn" id="next" type="button">Neste forside</button></div>
+</section>
+
+<section data-step="end" hidden>
+<h1 class="t">Til slutt</h1>
+<fieldset><legend>Hvilken forside liker du best?</legend><div class="th" id="best"></div></fieldset>
+<fieldset id="verst"><legend>Hvilken forside ville du helst ikke hatt?</legend></fieldset>
+<fieldset id="viktig"><legend>Hva er viktigst for deg på forsiden? Velg inntil tre.</legend></fieldset>
+<p class="err" id="e-viktig" hidden>Du kan velge inntil tre.</p>
+<label style="font-weight: 600">Hva mangler på forsiden? (valgfritt)<textarea id="mangler" maxlength="600"></textarea></label>
+<p class="warn" id="mode" hidden>Testmodus: Nettsiden er ikke koblet til et regneark ennå, så svarene lagres ikke.</p>
+<p class="err" id="e-end" hidden>Velg hvilken du liker best, og hvilken du helst ikke ville hatt.</p>
+<p class="err" id="e-send" hidden>Svaret ble ikke sendt. Sjekk nettforbindelsen og prøv igjen.</p>
+<div class="rowb"><button class="gh" id="back2" type="button">Tilbake</button><button class="btn" id="send" type="button">Send inn</button></div>
+</section>
+
+<section data-step="done" hidden>
+<h1 class="t" id="done-t">Takk!</h1>
+<p id="done-p">Svaret ditt er sendt. Du kan lukke siden.</p>
+</section>
+</main>
+
+<template id="tpl-A"><div class="scr">
+<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
+<div><h1>God morgen, Nora</h1><p class="mut">Tirsdag. Tre timer i dag, første frist på torsdag.</p></div>
+<section class="card dark">
+<div class="lab">Nå · 10.00–11.30</div>
+<h2 style="font-size: 21px">Fysikk 1 i lab 2</h2>
+<p class="mut">Ta med heftet til kapittel 5.</p>
+<button class="btn amb" style="align-self: flex-start">Åpne timen</button>
+</section>
+<section class="card">
+<div class="lab">Resten av dagen</div>
+<div>
+<div class="ln" style="border-top: 0"><div><strong>12.15 Veiledningstid</strong><div class="mut">Du har ikke valgt hva du vil jobbe med</div></div><button class="gh">Velg</button></div>
+<div class="ln"><div><strong>14.00 Matematikk R1</strong><div class="mut">Rom 204</div></div></div>
+</div>
+</section>
+<section class="card">
+<div class="lab">Frister denne uka</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Fagartikkel, første utkast</span><span class="mut">torsdag</span></div>
+<div class="ln"><span>Oppgavesett 3.2 i R1</span><span class="mut">fredag</span></div>
+<div class="ln"><span>Prøve i R1</span><span class="mut">fredag</span></div>
+</div>
+</section>
+<section class="card tint">
+<div class="lab">Fra mentor Henrik</div>
+<p>«Skal vi se på norskartikkelen sammen på torsdag?»</p>
+</section>
+<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
+</div></template>
+<template id="tpl-B"><div class="scr">
+<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
+<div><h1>Hei, Nora</h1><p class="mut">Du er godt i gang med uka.</p></div>
+<section class="card">
+<div class="lab">Ukas mål, satt av deg</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Bli trygg på produktregelen</span><span class="pill amb">Nådd</span></div>
+<div class="ln"><span>Levere første utkast i norsk</span><span class="pill">I gang</span></div>
+<div class="ln"><span>Øve muntlig engelsk to ganger</span><span class="pill">Ikke startet</span></div>
+</div>
+<p class="mut">1 av 3 mål nådd. Ta dem med til mentorsamtalen på torsdag.</p>
+</section>
+<section class="card">
+<div class="lab">Fagene dine</div>
+<div><div class="row sp"><span>Matematikk R1</span><span class="mut">55 %</span></div><div class="bar" aria-hidden="true"><i style="width: 55%"></i></div></div>
+<div><div class="row sp"><span>Norsk</span><span class="mut">35 %</span></div><div class="bar" aria-hidden="true"><i style="width: 35%"></i></div></div>
+<div><div class="row sp"><span>Engelsk</span><span class="mut">80 %</span></div><div class="bar" aria-hidden="true"><i style="width: 80%"></i></div></div>
+<div><div class="row sp"><span>Fysikk 1</span><span class="mut">30 %</span></div><div class="bar" aria-hidden="true"><i style="width: 30%"></i></div></div>
+</section>
+<section class="card warm">
+<div class="lab">Neste steg</div>
+<p>Femten minutter til, så sitter produktregelen.</p>
+<button class="btn" style="align-self: flex-start">Fortsett i R1</button>
+</section>
+<section class="card tint">
+<div class="lab">Sist fra læreren</div>
+<p>«Du mestrer derivasjonsreglene. Neste steg er å forklare framgangsmåten din.»</p>
+<p class="mut">Ingrid, matematikk</p>
+</section>
+<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
+</div></template>
+<template id="tpl-C"><div class="scr">
+<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
+<section class="card dark" style="gap: 12px; padding: 20px 16px">
+<div class="lab">Treneren din</div>
+<h1 style="font-size: 24px">Hei, Nora. Hva vil du få gjort nå?</h1>
+<button class="gh">Øve til R1-prøven på fredag</button>
+<button class="gh">Komme videre med fagartikkelen</button>
+<button class="gh">Planlegge veiledningstiden i dag</button>
+<div class="row" style="align-items: flex-end">
+<label style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; color: #C9D3E3">Eller skriv selv<input type="text" placeholder="Jeg lurer på …" style="min-height: 44px; border: 0; border-radius: 12px; padding: 0 12px; font: inherit; box-sizing: border-box; width: 100%"></label>
+<button class="btn amb">Spør</button>
+</div>
+</section>
+<section class="card">
+<div class="lab">Dagen din</div>
+<div>
+<div class="ln" style="border-top: 0"><span>10.00 Fysikk 1</span><span class="mut">lab 2</span></div>
+<div class="ln"><span>12.15 Veiledningstid</span><span class="mut">ikke planlagt</span></div>
+<div class="ln"><span>14.00 Matematikk R1</span><span class="mut">rom 204</span></div>
+</div>
+</section>
+<div class="row"><button class="gh" style="flex: 1">Meldinger (2)</button><button class="gh" style="flex: 1">Frister (3)</button></div>
+<p class="mut">Treneren bygger på Akademiets læreverk. Den gir deg ikke fasiten, men hjelper deg dit.</p>
+<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
+</div></template>
+<template id="tpl-D"><div class="scr">
+<div class="top"><span class="brand">Mitt Akademiet</span><button class="av" type="button" aria-label="Profilen din">N</button></div>
+<div><h1>Hei, Nora</h1><div class="row" style="margin-top: 8px; flex-wrap: wrap"><span class="pill amb">5 dager på rad</span><span class="pill">2 nye merker</span></div></div>
+<section class="card">
+<div class="lab">Fra folkene dine</div>
+<div>
+<div class="ln" style="border-top: 0; justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">H</span><div><strong>Henrik, mentor</strong><div>Skal vi se på norskartikkelen sammen på torsdag?</div></div></div>
+<div class="ln" style="justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">A</span><div><strong>Klassen din, 2STB</strong><div>Amalie delte notater til fysikkprøven.</div></div></div>
+<div class="ln" style="justify-content: flex-start; align-items: flex-start"><span class="ini" aria-hidden="true">I</span><div><strong>Ingrid, matematikk</strong><div>Fin innsats på oppgavesett 3.1.</div></div></div>
+</div>
+</section>
+<section class="card warm">
+<div class="lab">Studiegruppa di i R1</div>
+<p>Tre av fire har gjort oppgavesett 3.2.</p>
+<button class="btn" style="align-self: flex-start">Bli med på økta i kveld kl. 19</button>
+</section>
+<section class="card tint">
+<div class="lab">Skjer på skolen</div>
+<div>
+<div class="ln" style="border-top: 0"><span>Elevrådet møtes i storefri</span><span class="mut">onsdag</span></div>
+<div class="ln"><span>Juleavslutning i kantina</span><span class="mut">fredag</span></div>
+</div>
+</section>
+<section class="card">
+<div class="lab">I dag</div>
+<p>10.00 Fysikk 1 · 12.15 Veiledningstid · 14.00 Matematikk R1</p>
+</section>
+<nav class="nav" aria-label="Meny i skissen"><a class="on" href="#hjem">Hjem</a><a href="#fag">Fag</a><a href="#trener">Trener</a><a href="#meldinger">Meldinger</a><a href="#meg">Meg</a></nav>
+</div></template>
+
+<script src="config.js"></script>
+<script>
+(function () {
+  var URLX = (window.SVAR_URL || '').trim();
+  var $ = function (s) { return document.querySelector(s); };
+  var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  function el(tag, attrs) {
+    var e = document.createElement(tag), k;
+    for (k in attrs) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (var i = 2; i < arguments.length; i++) e.appendChild(arguments[i]);
+    return e;
+  }
+  var ROLES = ['Elev på ungdomsskole', 'Elev på videregående', 'Nettelev eller privatist', 'Student på høyskole eller fagskole', 'Ansatt', 'Tidligere elev'];
+  var PRI = ['Hva jeg har nå og senere i dag', 'Frister og oppgaver', 'Målene mine og framgangen min', 'En KI-trener som hjelper meg i gang', 'Meldinger fra mentor og lærere', 'Hva som skjer i klassen og på skolen', 'Rekke og merker', 'Karakterer og tilbakemeldinger'];
+  var KEYS = ['A', 'B', 'C', 'D'];
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var st = { id: (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(16).slice(2), rolle: '', order: shuffle(KEYS.slice()), i: 0, v: {} };
+  KEYS.forEach(function (k) { st.v[k] = { lyst: '', lett: '', kom: '' }; });
+
+  function radios(host, name, list) { list.forEach(function (v) { host.appendChild(el('label', { 'class': 'opt' }, el('input', { type: 'radio', name: name, value: v }), el('span', { text: v }))); }); }
+  function scale(host, name, lo, hi) {
+    var g = el('div', { 'class': 'sc' });
+    for (var n = 1; n <= 5; n++) g.appendChild(el('label', {}, el('input', { type: 'radio', name: name, value: String(n), 'aria-label': n + ' av 5' }), el('span', { text: String(n) })));
+    host.appendChild(g);
+    host.appendChild(el('div', { 'class': 'ends' }, el('span', { text: '1 = ' + lo }), el('span', { text: '5 = ' + hi })));
+  }
+  function val(name) { var c = $('input[name="' + name + '"]:checked'); return c ? c.value : ''; }
+  function setv(name, v) { all('input[name="' + name + '"]').forEach(function (i) { i.checked = (i.value === String(v)); }); }
+  function show(step) {
+    all('main > section').forEach(function (s) { s.hidden = (s.getAttribute('data-step') !== step); });
+    window.scrollTo(0, 0);
+    var h = $('main > section[data-step="' + step + '"] h1');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+  }
+
+  radios($('#rolle'), 'rolle', ROLES);
+  scale($('#q-lyst'), 'lyst', 'ingen lyst', 'veldig lyst');
+  scale($('#q-lett'), 'lett', 'veldig vanskelig', 'veldig lett');
+  KEYS.forEach(function (k) { $('#best').appendChild(el('label', {}, el('input', { type: 'radio', name: 'best', value: k }), el('img', { src: 'img/Forside-' + k + '.png', alt: '', loading: 'lazy' }), el('span', { text: 'Forside ' + k }))); });
+  radios($('#verst'), 'verst', KEYS.map(function (k) { return 'Forside ' + k; }).concat(['Ingen av dem er dårlige']));
+  PRI.forEach(function (p) { $('#viktig').appendChild(el('label', { 'class': 'opt' }, el('input', { type: 'checkbox', name: 'viktig', value: p }), el('span', { text: p }))); });
+  $('#viktig').addEventListener('change', function (e) {
+    var over = all('input[name="viktig"]:checked').length > 3;
+    if (over) e.target.checked = false;
+    $('#e-viktig').hidden = !over;
+  });
+  $('#vscreen').addEventListener('click', function (e) { if (e.target.closest('a')) e.preventDefault(); });
+
+  function renderV() {
+    var k = st.order[st.i], host = $('#vscreen');
+    $('#vcount').textContent = 'Forside ' + (st.i + 1) + ' av 4';
+    $('#vname').textContent = 'Forside ' + k;
+    host.replaceChildren($('#tpl-' + k).content.cloneNode(true));
+    host.setAttribute('aria-label', 'Forside ' + k + ', skisse');
+    setv('lyst', st.v[k].lyst); setv('lett', st.v[k].lett); $('#kom').value = st.v[k].kom;
+    $('#e-v').hidden = true;
+    $('#next').textContent = st.i === 3 ? 'Videre' : 'Neste forside';
+  }
+  function saveV() { var k = st.order[st.i]; st.v[k] = { lyst: val('lyst'), lett: val('lett'), kom: $('#kom').value.trim() }; }
+
+  $('#start').addEventListener('click', function () {
+    st.rolle = val('rolle');
+    if (!st.rolle) { $('#e-rolle').hidden = false; return; }
+    $('#e-rolle').hidden = true; st.i = 0; renderV(); show('v');
+  });
+  $('#next').addEventListener('click', function () {
+    saveV(); var k = st.order[st.i];
+    if (!st.v[k].lyst || !st.v[k].lett) { $('#e-v').hidden = false; return; }
+    if (st.i < 3) { st.i++; renderV(); show('v'); } else show('end');
+  });
+  $('#back').addEventListener('click', function () { saveV(); if (st.i > 0) { st.i--; renderV(); show('v'); } else show('intro'); });
+  $('#back2').addEventListener('click', function () { st.i = 3; renderV(); show('v'); });
+
+  function post(p) {
+    var body = JSON.stringify(p), h = { 'Content-Type': 'text/plain;charset=utf-8' };
+    return fetch(URLX, { method: 'POST', body: body, headers: h })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { return !!j.ok; })
+      .catch(function () {
+        // Svaret kan ha kommet fram selv om nettleseren ikke fikk lese kvitteringen. Regnearket fjerner dubletter på id.
+        return fetch(URLX, { method: 'POST', mode: 'no-cors', body: body, headers: h }).then(function () { return true; }, function () { return false; });
+      });
+  }
+  $('#send').addEventListener('click', function () {
+    var best = val('best'), verst = val('verst');
+    if (!best || !verst) { $('#e-end').hidden = false; return; }
+    $('#e-end').hidden = true; $('#e-send').hidden = true;
+    var p = { id: st.id, rolle: st.rolle, rekkefolge: st.order.join(''), best: best, verst: verst.indexOf('Forside ') === 0 ? verst.slice(8) : 'Ingen',
+      viktigst: all('input[name="viktig"]:checked').map(function (i) { return i.value; }), mangler: $('#mangler').value.trim() };
+    KEYS.forEach(function (k) { p[k + '_lyst'] = st.v[k].lyst; p[k + '_lett'] = st.v[k].lett; p[k + '_kommentar'] = st.v[k].kom; });
+    if (!URLX) {
+      $('#done-t').textContent = 'Testmodus';
+      $('#done-p').textContent = 'Svaret ditt ble ikke lagret, fordi nettsiden ikke er koblet til et regneark ennå.';
+      show('done'); return;
+    }
+    var b = $('#send'); b.disabled = true; b.textContent = 'Sender …';
+    post(p).then(function (ok) { b.disabled = false; b.textContent = 'Send inn'; if (ok) show('done'); else $('#e-send').hidden = false; });
+  });
+  document.addEventListener('change', function () { $('#e-rolle').hidden = true; $('#e-v').hidden = true; $('#e-end').hidden = true; });
+  if (!URLX) $('#mode').hidden = false;
+})();
+</script>
+</body>
+</html>
